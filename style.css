@@ -1,0 +1,55 @@
+#form-submission {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+
+#form-submission input:not([type="submit"]),
+.gender-container {
+  flex: 1 1 calc(50% - 15px);
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#addres,
+#submit {
+  flex: 1 1 100% !important;
+}
+
+.gender-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#submit {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.texterror {
+  background-color: #fce4e4;
+  color: #cc0033;
+  border: 1px solid #fcc2c2;
+  padding: 12px;
+  margin: 10px auto;
+  max-width: 600px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  font-family: sans-serif;
+  display: block;
+}
+
+.texterror:empty {
+  display: none;
+}
